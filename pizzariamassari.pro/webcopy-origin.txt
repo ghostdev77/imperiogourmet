@@ -1,0 +1,332 @@
+Uri: https://cdn.utmify.com.br/scripts/utms/latest.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\scripts\utms\latest.js
+Content Type: text/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/icon?family=Material+Icons
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\icon
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\s\materialicons\v145\flUhRq6tzZclQEJ-Vdg-IuiaDsNZ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6V1s.ttf
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\s\poppins\v24\pxiByp8kv8JHgFVrLEj6V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9V1s.ttf
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\s\poppins\v24\pxiByp8kv8JHgFVrLGT9V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\s\poppins\v24\pxiEyp8kv8JHgFVrFJA.ttf
+Content Type: font/ttf
+
+Uri: https://pizzariamassari.pro/
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\index.htm
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/css/delivry.css
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\css\delivry.css
+Content Type: text/css
+
+Uri: https://pizzariamassari.pro/images/cover.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\cover.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/logo.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\logo.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/images/r1.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r1.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r10.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r10.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r11.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r11.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r12.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r12.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r2.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r2.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r3.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r3.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r4.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r4.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r5.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r5.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r6.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r6.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r7.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r7.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r8.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r8.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/r9.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\r9.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/images/verificado.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\images\verificado.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/index.htm
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\index-1.htm
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/js/all.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/js/delivry.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\js\delivry.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/js/jquery.min.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\js\jquery.min.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/npm/sweetalert2%4011
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\npm\sweetalert2@11
+Content Type: 
+
+Uri: https://pizzariamassari.pro/produtos/bacon.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\bacon.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/bananacomcanela.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\bananacomcanela.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/beijinho.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\beijinho.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/brigadeiro.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\brigadeiro.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/brocoliscombacon.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\brocoliscombacon.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/calabresa.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\calabresa.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/calabresacomcheddar.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\calabresacomcheddar.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/churrasquimha.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\churrasquimha.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/frangocomcatupiry.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\frangocomcatupiry.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/js/all.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\js\all.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/produtos/js/deliveryProduto.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\js\deliveryProduto.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/produtos/js/jquery-mask.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\js\jquery-mask.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/produtos/js/jquery.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\js\jquery.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/produtos/js/sweetalert.min.js
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\js\sweetalert.min.js
+Content Type: application/x-javascript
+
+Uri: https://pizzariamassari.pro/produtos/lombinho.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\lombinho.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/marguerita.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\marguerita.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/Massaricasal.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\Massaricasal.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/Massarifamilia.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\Massarifamilia.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/Massariindividual.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\Massariindividual.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/milhoverde.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\milhoverde.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/mm.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\mm.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/modadacasa.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\modadacasa.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/morangocomnutella.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\morangocomnutella.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/portuguesa.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\portuguesa.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/prestigio.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\prestigio.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/quatroqueijos.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\quatroqueijos.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/romeuejulieta.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\romeuejulieta.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/strogonoffdecarne.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\strogonoffdecarne.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/produtos/strogonoffdefrango.html
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\produtos\strogonoffdefrango.html
+Content Type: text/html
+
+Uri: https://pizzariamassari.pro/sabores/bacon.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\bacon.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/bananacomcanela.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\bananacomcanela.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/beijinho.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\beijinho.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/brigadeiro.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\brigadeiro.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/brocoliscombacon.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\brocoliscombacon.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/calabresacomcheddar.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\calabresacomcheddar.png
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/calabresaemdobro.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\calabresaemdobro.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/sabores/casal.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\casal.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/churrasquinha.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\churrasquinha.png
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/familia.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\familia.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/frangocomcatupiry.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\frangocomcatupiry.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/individual.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\individual.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/lombinho.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\lombinho.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/marguerita.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\marguerita.jpg
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/sabores/milhoverde.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\milhoverde.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/sabores/mm.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\mm.png
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/moarangocomnutella.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\moarangocomnutella.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/modadacasa.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\modadacasa.png
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/portuguesa.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\portuguesa.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/sabores/prestigio.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\prestigio.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/sabores/quatroqueijos.jpg
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\quatroqueijos.jpg
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/romeuejulieta.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\romeuejulieta.png
+Content Type: image/jpeg
+
+Uri: https://pizzariamassari.pro/sabores/strogonoffdecarne.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\strogonoffdecarne.png
+Content Type: image/png
+
+Uri: https://pizzariamassari.pro/sabores/strogonoffdefrango.png
+File Name: C:\Downloaded Web Sites\pizzariamassari.pro\sabores\strogonoffdefrango.png
+Content Type: image/png
+
